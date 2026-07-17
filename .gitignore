@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+data/inventory.db
+data/reports/*.txt
+data/reports/*.png

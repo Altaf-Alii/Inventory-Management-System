@@ -1,0 +1,29 @@
+==================================================
+        INVENTORY MANAGEMENT REPORT
+==================================================
+Generated: 2026-07-17 18:11:43
+
+-- Inventory Overview --
+Total products: 5
+Total inventory value: $2,483.15
+
+-- Sales Summary --
+Total transactions: 5
+Total units sold: 28
+Total revenue: $664.32
+
+-- Best-Selling Products --
+1. Wireless Mouse - 18 unit(s) sold
+2. Mechanical Keyboard - 5 unit(s) sold
+3. Webcam HD - 3 unit(s) sold
+4. Laptop Stand - 2 unit(s) sold
+
+-- Low Stock Alerts --
+[ALERT] USB-C Cable - 3 left (threshold: 10)
+
+-- Full Product List --
+[1] Wireless Mouse | Electronics | $15.99 | Qty: 32 | Supplier: TechSupply Co.
+[2] Mechanical Keyboard | Electronics | $45.50 | Qty: 25 | Supplier: TechSupply Co.
+[3] USB-C Cable | Accessories | $5.99 | Qty: 3 | Supplier: CableWorld
+[4] Laptop Stand | Accessories | $22.00 | Qty: 18 | Supplier: ErgoGoods
+[5] Webcam HD | Electronics | $35.00 | Qty: 12 | Supplier: TechSupply Co.
